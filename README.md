@@ -1,4 +1,4 @@
-# 🚗 WhatNext VisionMotors – Vehicle Management System
+# 🚗 WhatNext Vision Motors: Shaping the Future of Mobility with Innovation and Excellence
 
 ## 📌 Project Overview
 
@@ -62,25 +62,25 @@ Uses Scheduled Apex to execute the batch job automatically according to a config
        Vehicle Order
               |
               v
-      Apex Trigger
+       Apex Trigger
               |
               v
-    Trigger Handler Class
+       Trigger Handler Class
               |
               v
-   Stock Availability Check
+       Stock Availability Check
               |
               v
        Order Processing
               |
               v
-          Batch Apex
+       Batch Apex
               |
               v
-        Scheduled Apex
+       Scheduled Apex
               |
               v
-     Automated Processing
+       Automated Processing
 ```
 
 ## 📂 Project Structure
@@ -161,6 +161,8 @@ Computer Science and Engineering
 
 GitHub: [ParnapalliSabiyaKousar](https://github.com/ParnapalliSabiyaKousar)
 
----
 
 ⭐ If you find this project useful, feel free to explore the repository and learn from its implementation.
+
+
+
