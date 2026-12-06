@@ -152,6 +152,28 @@ Through this project, the following Salesforce development concepts are demonstr
 - Scheduled Apex.
 - Salesforce Metadata Management.
 - Version Control using Git and GitHub.
+## 📸 Project Screenshots
+
+### Salesforce Home Page
+![Salesforce Homepage](Screenshots/Screenshots/Salesforce_Homepage.png)
+
+### Vehicle Management
+![Vehicle Object](Screenshots/Screenshots/Vehicle_Object.png)
+
+### Vehicle Dealer Management
+![Vehicle Dealer](Screenshots/Screenshots/Vehicle_Dealer.png)
+
+### Vehicle Customer Management
+![Vehicle Customer](Screenshots/Screenshots/Vehicle_Customer.png)
+
+### Vehicle Order Management
+![Vehicle Order](Screenshots/Screenshots/Vehicle_Order.png)
+
+### Vehicle Test Drive
+![Vehicle Test Drive](Screenshots/Screenshots/Vehicle_Test_Drive.png)
+
+### Vehicle Service Request
+![Vehicle Service Request](Screenshots/Screenshots/Vehicle_Service_Request.png)
 
 ## 👩‍💻 Author
 
