@@ -155,16 +155,16 @@ Through this project, the following Salesforce development concepts are demonstr
 ## 📸 Project Screenshots
 
 ### Vehicle Management
-![Vehicle](force-app/main/default/Screenshots/Screenshots/Vehicle.png)
+![Vehicle](Screenshots/Screenshots/Vehicle.png)
 
 ### Vehicle Customers
-![Vehicle Customers](force-app/main/default/Screenshots/Screenshots/Vehicle%20Customers.png)
+![Vehicle Customers](Screenshots/Screenshots/Vehicle%20Customers.png)
 
 ### Vehicle Dealers
-![Vehicle Dealers](force-app/main/default/Screenshots/Screenshots/Vehicle%20Dealers.png)
+![Vehicle Dealers](Screenshots/Screenshots/Vehicle%20Dealers.png)
 
 ### Vehicle Orders
-![Vehicle Orders](force-app/main/default/Screenshots/Screenshots/Vehicle%20Orders.png)
+![Vehicle Orders](Screenshots/Screenshots/Vehicle%20Orders.png)
 
 ## 👩‍💻 Author
 
